@@ -670,7 +670,7 @@ mark{background:var(--mark);color:inherit;padding:0 .08em;box-shadow:inset 0 -2p
 <!-- ================= HOME ================= -->
 <div id="home">
   <section class="hero" id="top">
-    <div class="hero-kicker fade-up"><span class="hk-left"><span><i class="dot"></i> তথ্যনির্ভর স্টাডি আর্কাইভ</span><time class="hk-edited" id="hk-edited" datetime="2026-12-05T20:32:21+06:00">Last edited: ৫ ডিসেম্বর ২০২৬ · রাত ৮:৩২</time></span><span class="hk-right"><span>ঢাকা · ২০২৬</span><time class="hk-time" id="hk-time" aria-live="off"></time></span></div>
+    <div class="hero-kicker fade-up"><span class="hk-left"><span><i class="dot"></i> তথ্যনির্ভর স্টাডি আর্কাইভ</span><!-- Last edited stamp — fixed value; শুধুমাত্র ফাইলে প্রকৃত এডিট হলে হাতে করে আপডেট করতে হবে (ঢাকা সময়) --><time class="hk-edited" id="hk-edited" datetime="2026-12-05T20:50:00+06:00">Last edited: ৫ ডিসেম্বর ২০২৬ · রাত ৮:৫০</time></span><span class="hk-right"><span>ঢাকা · ২০২৬</span><time class="hk-time" id="hk-time" aria-live="off"></time></span></div>
     <h2 class="wordmark" id="wordmark" aria-label="বাংলাদেশ" data-text="বাংলাদেশ"></h2>
     <div class="hero-bottom">
       <h1 class="fade-up">আপনার প্রস্তুতি গুরুতর। <em>পড়ার জায়গাটাও তেমন হওয়া উচিত।</em></h1>
@@ -1451,18 +1451,6 @@ mark{background:var(--mark);color:inherit;padding:0 .08em;box-shadow:inset 0 -2p
   }
   tick(); setInterval(tick, 1000);
 
-  /* last-edited stamp (Dhaka-style time, Bengali digits) */
-  (function () {
-    var el = $('#hk-edited'); if (!el) return;
-    var d = new Date(document.lastModified);
-    if (isNaN(d) || d.getFullYear() < 2020) return;
-    var mo = ['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'][d.getMonth()];
-    var h = d.getHours();
-    var part = h < 4 ? 'রাত' : h < 6 ? 'ভোর' : h < 12 ? 'সকাল' : h < 15 ? 'দুপুর' : h < 18 ? 'বিকাল' : h < 20 ? 'সন্ধ্যা' : 'রাত';
-    el.textContent = 'Last edited: ' + bn(d.getDate() + ' ' + mo + ' ' + d.getFullYear()) + ' · ' + part + ' ' + bn((h % 12 || 12) + ':' + pad(d.getMinutes()));
-    el.setAttribute('datetime', d.toISOString());
-  })();
-
   /* ============================================================
      BOOT
      ============================================================ */
@@ -1480,6 +1468,6 @@ mark{background:var(--mark);color:inherit;padding:0 .08em;box-shadow:inset 0 -2p
 })();
 </script>
 <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6390ff3fc525354',t:'MTc5NjIwMTE5OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6390ff3fc525354',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a653d0477cb40d3b',t:'MTc5NjQ4MTcwNg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a653d0477cb40d3b',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a653e34198c28b86',t:'MTc5NjQ4MjQ4Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a653e34198c28b86',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
